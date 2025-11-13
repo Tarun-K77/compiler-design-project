@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Phishing Detector</title>
+  <style>
+    body {
+      width: 330px;
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      margin: 0;
+      padding: 15px;
+      border-radius: 12px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    input {
+      width: 95%;
+      padding: 8px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    button {
+      margin-top: 10px;
+      width: 100%;
+      background-color: #0078ff;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #005ecb;
+    }
+
+    .result {
+      margin-top: 15px;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .safe {
+      background-color: #d4edda;
+      color: #155724;
+    }
+
+    .phish {
+      background-color: #f8d7da;
+      color: #721c24;
+    }
+
+    .result b {
+      font-size: 18px;
+      display: block;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Phishing Detector</h2>
+  <input type="text" id="url" placeholder="Enter URL (e.g. https://example.com)">
+  <button id="check">Check Safety</button>
+  <div id="result" class="result"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
